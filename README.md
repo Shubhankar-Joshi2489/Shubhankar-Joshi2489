@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi there, I'm Shubhankar Joshi 👋
 
-<!--
-**Shubhankar-Joshi2489/Shubhankar-Joshi2489** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate developer focused on building clean web applications, solving algorithmic challenges, and contributing to open source.
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• 🔭 Currently working on: Code-Craft & full-stack web projects
+• 🌱 Currently learning: Modern React ecosystems, data structures & algorithms in C++, and Python
+• 👯 Looking to collaborate on: Open-source Python tools and web development projects
+• 💬 Ask me about: C++, Python, JavaScript, React, or Git workflows
+• 📫 How to reach me: [your-email@example.com] | [LinkedIn URL]
+
+🛠️ Tech Stack & Tools
+
+Languages
+
+
+Frontend & Frameworks
+
+
+
+Tools & Platforms
+
+
+
+📊 GitHub Stats
