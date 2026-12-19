@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Shubhankar Joshi 👋</h1>
 
 <p align="center">
-  A passionate developer focused on building clean web applications, solving algorithmic challenges, and contributing to open source.
+  A passionate developer focused on building great software applications, solving algorithmic challenges, and contributing to open source.
 </p>
 
 <p align="center">
