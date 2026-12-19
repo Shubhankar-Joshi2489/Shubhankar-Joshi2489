@@ -57,7 +57,7 @@
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shubhankar-Joshi2489&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=prs_merged,prs_merged_percentage" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shubhankar-Joshi2489&theme=tokyonight" alt="Top languages" />
+
 </p>
 
 <p align="center">
